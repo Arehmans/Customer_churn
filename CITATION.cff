@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Feature freshness and cost-sensitive abstention in out-of-time churn prediction on KKBox"
+authors:
+  - family-names: "<Family name>"
+    given-names: "<Given name>"
+type: software
+license: MIT
+# Fill in after publication:
+# preferred-citation:
+#   type: article
+#   journal: "Expert Systems with Applications"
+#   doi: "<DOI>"

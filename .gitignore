@@ -1,0 +1,42 @@
+# Data (download separately; see README)
+data/
+*.7z
+*.zip
+*.csv.gz
+# Run outputs and caches (large)
+runs/
+cache/
+*.npz
+*.parquet
+*.pkl
+*.joblib
+*.cbm
+*.pt
+catboost_info/
+kkbox_work/
+frozen_choices.json
+# Keep committed results
+!results/**
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+# Credentials
+kaggle.json
+.env
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# LaTeX build files
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.synctex.gz

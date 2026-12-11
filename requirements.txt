@@ -1,0 +1,22 @@
+# Versions recorded on the experiment machine (Python 3.13.7). Full pinned list: requirements-lock.txt
+numpy==2.5.5
+pandas==3.1.1
+polars==2.2.0
+pyarrow>=18.1
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.4.1
+catboost==1.2.10
+matplotlib==3.11.2
+shap
+psutil
+py7zr          # only needed if no 7z binary is available for the KKBox archives
+jupyter
+pyyaml
+kaggle         # KKBox download (setup_data.py)
+pytest
+# FT-Transformer (GPU recommended); install the torch build matching your CUDA version
+torch==2.14.1
+# Optional: TabPFN baseline (Sec. 4.3)
+# tabpfn==10.3.0

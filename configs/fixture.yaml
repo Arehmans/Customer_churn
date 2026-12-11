@@ -1,0 +1,12 @@
+# Synthetic fixture in the official schema (with decoys), used by the tests. Numbers are meaningless as results.
+# Paths are set by run_all.py to work/fixtures/<variant>/...
+run_mode: full
+data_source: fixture
+fixture_variant: A
+fixture_n_customers: 6000
+smoke_sample_fraction: 0.5
+ensemble_seeds: [11, 22, 33]
+lgb_params: {num_leaves: 15, min_child_samples: 20}
+lgb_max_rounds: 300
+lgb_early_stopping: 30
+bootstrap_reps: 20

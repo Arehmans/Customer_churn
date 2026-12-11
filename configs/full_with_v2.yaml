@@ -1,0 +1,12 @@
+# Sensitivity run: same as full.yaml, but transactions_v2.csv rows dated on/before each cutoff are merged in
+# (exact duplicates of transactions.csv rows dropped). transactions_v2.csv was released later (data refresh) and
+# contains back-dated rows that are not in transactions.csv, so this is a robustness check, not the main benchmark.
+run_name: full_with_v2
+run_mode: full
+data_source: kaggle
+input_root: data/raw
+use_transactions_v2: always
+ensemble_seeds: [11, 22, 33, 44, 55]
+lgb_max_rounds: 2000
+lgb_early_stopping: 100
+bootstrap_reps: 200

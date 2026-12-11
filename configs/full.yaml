@@ -1,0 +1,9 @@
+# Real Kaggle data, all official February (train.csv) and March (train_v2.csv) IDs.
+run_name: full
+run_mode: full
+data_source: kaggle
+input_root: data/raw
+ensemble_seeds: [11, 22, 33, 44, 55]
+lgb_max_rounds: 2000
+lgb_early_stopping: 100
+bootstrap_reps: 200

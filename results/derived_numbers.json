@@ -1,0 +1,77 @@
+{
+  "confusion": {
+    "xgboost": {
+      "threshold": 0.26679596304893494,
+      "tp": 45340,
+      "fp": 23480,
+      "fn": 41990,
+      "tn": 860150
+    },
+    "catboost": {
+      "threshold": 0.26807142620975755,
+      "tp": 44993,
+      "fp": 23669,
+      "fn": 42337,
+      "tn": 859961
+    },
+    "lightgbm": {
+      "threshold": 0.2806025786034305,
+      "tp": 44721,
+      "fp": 22197,
+      "fn": 42609,
+      "tn": 861433
+    },
+    "ft_transformer": {
+      "threshold": 0.2769523561000824,
+      "tp": 45385,
+      "fp": 24048,
+      "fn": 41945,
+      "tn": 859582
+    },
+    "logreg": {
+      "threshold": 0.2608608533694093,
+      "tp": 45353,
+      "fp": 27335,
+      "fn": 41977,
+      "tn": 856295
+    }
+  },
+  "avg_rank": {
+    "Chow reject rule": 2.2222222222222223,
+    "CAC": 2.4722222222222223,
+    "Two-threshold rule": 2.888888888888889,
+    "Cost-optimal threshold": 5.055555555555555,
+    "Confidence abstention": 5.416666666666667,
+    "Marginal conformal": 6.555555555555555,
+    "Class-cond. conformal": 6.722222222222222,
+    "F1-tuned threshold": 7.027777777777778,
+    "Shift-weighted conformal": 7.333333333333333,
+    "Threshold 0.5": 9.305555555555555
+  },
+  "n_best": {
+    "CAC": 9,
+    "Chow reject rule": 12,
+    "Class-cond. conformal": 1,
+    "Confidence abstention": 2,
+    "Cost-optimal threshold": 5,
+    "F1-tuned threshold": 6,
+    "Marginal conformal": 0,
+    "Shift-weighted conformal": 0,
+    "Threshold 0.5": 0,
+    "Two-threshold rule": 9
+  },
+  "refit_seconds": {
+    "logreg": 52.3,
+    "lightgbm": 17.200000000000003,
+    "xgboost": 37.19999999999999,
+    "catboost": 302.29999999999995,
+    "ft_transformer": 1418.6000000000004
+  },
+  "trial_seconds": {
+    "catboost": 115.55,
+    "ft_transformer": 347.48333333333335,
+    "lightgbm": 4.1499999999999995,
+    "logreg": 10.733333333333334,
+    "xgboost": 8.758333333333333
+  }
+}
